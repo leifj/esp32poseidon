@@ -20,7 +20,6 @@ static const int MUX_S3 = 35; // bad choice - input only. not neded for this app
 static const String bandName[] = {"160","10/12/15","17/20","6","80","30/40"};
 int bandVoltages[] = {0,0,0,0,0,0};
 int band = -1;
-unsigned long ota_progress_millis = 0;
 
 unsigned int previousMillis = 0;
 unsigned const int interval = 30*1000;
